@@ -218,8 +218,37 @@ a:hover {
 .nav-link:hover {
   color: #e6c200 !important; /* gold accent */
 }
+/* Dark background for mobile navbar dropdown */
+.navbar-collapse {
+  background: var(--bg-dark) !important;
+  padding: 1rem 0;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+}
 
+/* Optional: Make links more visible on mobile */
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--silver-soft) !important;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #e6c200 !important; /* gold hover */
+}
 /* Footer social icon hover */
 footer .text-muted:hover svg {
   color: #e6c200 !important;
+
+}
+.navbar-collapse {
+  background: var(--bg-dark) !important;
+  padding: 1rem 0;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
