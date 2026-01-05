@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | AnnaDima Projects NPO</title>
+  <meta name="description" content="Frequently asked questions about AnnaDima Projects NPO — opportunities, eligibility, costs, and how to get involved.">
+  
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- BOOTSTRAP ICONS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- CSS FILES -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    body { 
+      background: var(--bg-dark); 
+      color: var(--silver-soft); 
+      font-family: 'DM Sans', sans-serif; 
+    }
+    h1, h2, h3 { 
+      font-family: 'Inter', sans-serif; 
+      letter-spacing: -0.5px; 
+    }
+    .faq-item {
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: border-color 0.3s ease;
+    }
+    .faq-item:hover {
+      border-color: rgba(230, 194, 0, 0.3); /* gold hover */
+    }
+    .faq-question {
+      cursor: pointer;
+      padding: 1.25rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-answer {
+      padding-bottom: 1.25rem;
+    }
+    .rotate-180 {
+      transform: rotate(180deg);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= FULL NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">AnnaDima Projects</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+  <li class="nav-item"><a class="nav-link {{#if home}}active{{/if}}" href="index.html">Home</a></li>
+  <li class="nav-item"><a class="nav-link {{#if about}}active{{/if}}" href="about.html">About</a></li>
+  <li class="nav-item"><a class="nav-link" href="opportunities.html">Opportunities</a></li>
+  <li class="nav-item"><a class="nav-link" href="mentors.html">Mentors</a></li>
+  <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+  <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+  <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+  <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  <li class="nav-item">
+    <button class="btn btn-outline-silver btn-sm" ...>Login / Join</button>
+  </li>
+</ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= FAQ CONTENT ================= -->
+<section class="py-5">
+  <div class="container">
+    <h1 class="mb-4">Frequently Asked Questions</h1>
+    <p class="text-muted mb-5">Everything you need to know about our platform, opportunities, and how to get involved.</p>
+
+    <!-- Use proper Bootstrap accordion structure -->
+    <div class="accordion" id="faqAccordion">
+
+      <!-- Q1 -->
+      <div class="accordion-item bg-transparent border-0 faq-item">
+        <h2 class="accordion-header" id="heading1">
+          <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="false" aria-controls="q1">
+            Is this platform free for youth?
+          </button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+          <div class="accordion-body text-muted">
+            Yes! All services — profile creation, mentorship matching, and opportunity applications — are completely free for South African youth aged 16–35.
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="accordion-item bg-transparent border-0 faq-item">
+        <h2 class="accordion-header" id="heading2">
+          <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">
+            Do I need a CV to join?
+          </button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+          <div class="accordion-body text-muted">
+            You can join with just your name and email, but you’ll need to upload a CV or complete your profile to apply for opportunities. We offer free CV workshops to help you build one!
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="accordion-item bg-transparent border-0 faq-item">
+        <h2 class="accordion-header" id="heading3">
+          <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">
+            How are mentors vetted?
+          </button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+          <div class="accordion-body text-muted">
+            All mentors undergo background checks, reference verification, and orientation training. We only partner with professionals committed to ethical, supportive guidance.
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="accordion-item bg-transparent border-0 faq-item">
+        <h2 class="accordion-header" id="heading4">
+          <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">
+            Are donations tax-deductible?
+          </button>
+        </h2>
+        <div id="q4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+          <div class="accordion-body text-muted">
+            Yes! AnnaDima Projects NPO is approved under <strong>Section 18A of the Income Tax Act</strong>. Donors receive a certificate for tax deduction purposes.
+          </div>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="accordion-item bg-transparent border-0 faq-item">
+        <h2 class="accordion-header" id="heading5">
+          <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false" aria-controls="q5">
+            How do I report an issue or give feedback?
+          </button>
+        </h2>
+        <div id="q5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+          <div class="accordion-body text-muted">
+            Email us at <a href="mailto:info@annadimanpo.org.za" class="text-silver">info@annadimanpo.org.za</a> or use the <a href="contact.html" class="text-silver">contact form</a>. We respond within 48 business hours.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-3 border-top border-dark text-center small text-muted">
+  <div class="container">
+    <p>© 2026 AnnaDima Projects NPO | NPO Reg: 123-456-789</p>
+  </div>
+</footer>
+
+<!-- ================= MODAL (for Login) ================= -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content glass-modal p-4">
+      <h4 class="mb-2 fw-semibold">Welcome Back</h4>
+      <p class="text-muted mb-4">Access your dashboard</p>
+      <form>
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Email" required>
+        </div>
+        <div class="mb-3">
+          <input type="password" class="form-control" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-silver w-100">Login</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ================= JS ================= -->
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

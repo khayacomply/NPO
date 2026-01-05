@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate | AnnaDima Projects NPO</title>
+  <meta name="description" content="Support youth career development in South Africa. Your donation to AnnaDima Projects NPO is tax-deductible under Section 18A of the Income Tax Act.">
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- BOOTSTRAP ICONS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- CSS FILES -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    body {
+      background: var(--bg-dark);
+      color: var(--silver-soft);
+      font-family: 'DM Sans', sans-serif;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Inter', sans-serif;
+      letter-spacing: -0.5px;
+    }
+    .donation-impact-card {
+      border-left: 3px solid #e6c200;
+    }
+    .payment-option {
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 1.25rem;
+      transition: all 0.3s ease;
+    }
+    .payment-option:hover {
+      border-color: rgba(230, 194, 0, 0.4);
+      background: rgba(230, 194, 0, 0.03);
+    }
+    .section-18a-badge {
+      background: rgba(74, 185, 135, 0.15);
+      color: #4ab987;
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+      font-weight: 600;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">AnnaDima Projects</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+  <li class="nav-item"><a class="nav-link {{#if home}}active{{/if}}" href="index.html">Home</a></li>
+  <li class="nav-item"><a class="nav-link {{#if about}}active{{/if}}" href="about.html">About</a></li>
+  <li class="nav-item"><a class="nav-link" href="opportunities.html">Opportunities</a></li>
+  <li class="nav-item"><a class="nav-link" href="mentors.html">Mentors</a></li>
+  <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+  <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+  <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+  <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  <li class="nav-item">
+    <button class="btn btn-outline-silver btn-sm" ...>Login / Join</button>
+  </li>
+</ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="py-5 text-center" style="background: rgba(18,18,22,0.6);">
+  <div class="container">
+    <span class="section-18a-badge mb-2">
+      <i class="bi bi-check-circle me-1"></i> Section 18A Approved
+    </span>
+    <h1 class="display-5 fw-bold mb-3">Support South African Youth</h1>
+    <p class="lead text-muted">
+      Your donation is <strong>100% tax-deductible</strong> and directly funds mentorship, skills training, and job placements.
+    </p>
+  </div>
+</section>
+
+<!-- ================= IMPACT ================= -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Your Impact</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card-hover donation-impact-card p-4 h-100">
+          <h3>R250</h3>
+          <p>Covers CV workshop materials for 5 youth</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-hover donation-impact-card p-4 h-100">
+          <h3>R500</h3>
+          <p>Supports one youth through a 4-week mentorship program</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-hover donation-impact-card p-4 h-100">
+          <h3>R1,200</h3>
+          <p>Funds interview coaching and professional attire for a job seeker</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW TO GIVE ================= -->
+<section class="py-5 bg-dark" style="background: rgba(20,20,23,0.6);">
+  <div class="container">
+    <h2 class="text-center mb-5">How to Donate</h2>
+    
+    <!-- PayFast (Recommended) -->
+    <div class="payment-option mb-4">
+      <div class="d-flex align-items-start">
+        <i class="bi bi-credit-card me-3 fs-4 text-silver"></i>
+        <div>
+          <h4>Secure Online (PayFast)</h4>
+          <p>Instant tax certificate. Supports credit/debit cards, EFT, and mobile wallets.</p>
+          <a href="https://www.payfast.co.za/annadimanpo" target="_blank" class="btn btn-silver">Donate Now via PayFast</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- EFT -->
+    <div class="payment-option mb-4">
+      <div class="d-flex align-items-start">
+        <i class="bi bi-bank me-3 fs-4 text-silver"></i>
+        <div>
+          <h4>Bank EFT</h4>
+          <p>
+            <strong>Account Name:</strong> AnnaDima Projects NPO<br>
+            <strong>Bank:</strong> First National Bank (FNB)<br>
+            <strong>Account Number:</strong> 6291054321<br>
+            <strong>Branch Code:</strong> 250655<br>
+            <strong>Reference:</strong> Your Email + "Donation"
+          </p>
+          <p class="text-muted small">
+            Email your proof of payment to <a href="mailto:finance@annadimanpo.org.za" class="text-silver">finance@annadimanpo.org.za</a> to receive your Section 18A certificate.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SnapScan -->
+    <div class="payment-option">
+      <div class="d-flex align-items-start">
+        <i class="bi bi-qr-code me-3 fs-4 text-silver"></i>
+        <div>
+          <h4>SnapScan / Zapper</h4>
+          <p>Scan the QR code below to donate instantly from your banking app.</p>
+          <div class="text-center mt-2">
+            <div class="bg-dark d-inline-block p-2 rounded" style="border: 1px dashed rgba(255,255,255,0.2);">
+              <span class="text-muted">[QR Code Placeholder]</span>
+            </div>
+            <p class="text-muted small mt-2">QR code will be active soon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 18A EXPLAINER ================= -->
+<section class="py-5">
+  <div class="container">
+    <div class="card-hover p-4">
+      <h3 class="mb-3"><i class="bi bi-file-earmark-check me-2"></i> What is Section 18A?</h3>
+      <p>
+        Section 18A of the South African Income Tax Act allows donors to claim a <strong>tax deduction</strong> for donations made to approved Public Benefit Organisations (PBOs).
+      </p>
+      <p>
+        AnnaDima Projects NPO is a registered PBO (NPO Reg: <strong>123-456-789</strong>) with Section 18A approval from SARS. 
+        You’ll receive an official certificate within 7 days of your donation.
+      </p>
+      <p class="text-muted small mb-0">
+        Maximum deduction: 10% of your taxable income.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRANSPARENCY ================= -->
+<section class="py-5 bg-dark" style="background: rgba(20,20,23,0.6);">
+  <div class="container text-center">
+    <h2 class="mb-4">Transparency Promise</h2>
+    <p class="lead mb-4">We are accountable to you and the youth we serve.</p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h4>85%</h4>
+        <p class="text-muted">Of every rand goes directly to programs</p>
+      </div>
+      <div class="col-md-4">
+        <h4>Annual Reports</h4>
+        <p class="text-muted">Publicly available on our website</p>
+      </div>
+      <div class="col-md-4">
+        <h4>DSD Registered</h4>
+        <p class="text-muted">Compliant with NPO Act No. 71 of 1997</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-4 border-top border-dark text-center small">
+  <div class="container">
+    <!-- Social Icons -->
+    <div class="mt-3 mb-3">
+      <a href="https://linkedin.com/in/YOUR_PROFILE" class="text-muted mx-2 fs-5" aria-label="LinkedIn">
+        <i class="bi bi-linkedin"></i>
+      </a>
+      <a href="https://instagram.com/YOUR_HANDLE" class="text-muted mx-2 fs-5" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="https://youtube.com/@YOUR_CHANNEL" class="text-muted mx-2 fs-5" aria-label="YouTube">
+        <i class="bi bi-youtube"></i>
+      </a>
+      <a href="https://x.com/YOUR_HANDLE" class="text-muted mx-2 fs-5" aria-label="X (Twitter)">
+        <i class="bi bi-twitter-x"></i>
+      </a>
+      <a href="https://tiktok.com/@YOUR_HANDLE" class="text-muted mx-2 fs-5" aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+      </a>
+    </div>
+    <p class="text-muted">
+      © 2026 AnnaDima Projects NPO. NPO Reg: <strong>123-456-789</strong><br>
+      <a href="privacy.html" class="text-muted">Privacy Policy</a> | 
+      <a href="terms.html" class="text-muted">Terms of Use</a>
+    </p>
+    <p class="text-muted mt-2">
+      <strong>Section 18A Approved</strong> — Donations are tax-deductible in South Africa.
+    </p>
+  </div>
+</footer>
+
+<!-- ================= MODALS ================= -->
+<div class="modal fade" id="authModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content glass-modal p-4">
+      <h4 class="mb-2 fw-semibold">Welcome Back</h4>
+      <p class="text-muted mb-4">Access your donor dashboard or profile</p>
+      <form id="loginForm">
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Email address" required>
+        </div>
+        <div class="mb-3">
+          <input type="password" class="form-control" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-silver w-100 mb-3">Login Securely</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Simulate login redirect
+  document.getElementById('loginForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('✅ Login successful! Redirecting to your dashboard...');
+  });
+</script>
+
+</body>
+</html>

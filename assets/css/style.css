@@ -1,0 +1,225 @@
+/* =========================================
+   LUXURY NGO CAREER PLATFORM – CORE THEME
+   ========================================= */
+
+/* ---------- ROOT VARIABLES ---------- */
+:root {
+  --bg-dark: #0e0e10;
+  --bg-dark-soft: #141417;
+
+  --silver: #c9ccd6;
+  --silver-soft: #e6e7eb;
+  --silver-muted: rgba(201, 204, 214, 0.6);
+
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.18);
+
+  --radius-lg: 18px;
+  --radius-md: 12px;
+
+  --transition: all 0.3s ease;
+}
+
+/* ---------- BASE ---------- */
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg-dark);
+  color: var(--silver-soft);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Inter', sans-serif;
+  color: var(--silver-soft);
+  letter-spacing: -0.5px;
+}
+
+a {
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--silver);
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: var(--silver-muted) !important;
+}
+
+.nav-link:hover {
+  color: var(--silver-soft) !important;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero video,
+.hero .hero-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 14, 16, 0.75),
+    rgba(14, 14, 16, 0.9)
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-silver {
+  background: linear-gradient(135deg, #e6e7eb, #c9ccd6);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0.7rem 1.6rem;
+}
+
+.btn-silver:hover {
+  opacity: 0.9;
+}
+
+.btn-outline-silver {
+  border: 1px solid var(--silver);
+  color: var(--silver);
+  border-radius: var(--radius-md);
+}
+
+.btn-outline-silver:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- GLASS MODAL ---------- */
+.modal-backdrop.show {
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.glass-modal {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- FORMS ---------- */
+.form-control {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.9rem;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--silver);
+  box-shadow: none;
+  color: #fff;
+}
+
+/* ---------- SMALL UTILITIES ---------- */
+.text-muted {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+/* ================= CARD HOVER EFFECTS ================= */
+.card-hover,
+.stats-card,
+.community-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 
+    transform 0.3s ease,
+    box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.4, 1),
+    border-color 0.4s ease;
+}
+
+.card-hover:hover,
+.stats-card:hover,
+.community-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(230, 194, 0, 0.3); /* soft gold edge */
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.3),
+    0 0 0 2px rgba(230, 194, 0, 0.1); /* outer glow */
+}
+
+/* For sections with dark background */
+.bg-dark .card-hover:hover,
+.bg-dark .stats-card:hover {
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.4),
+    0 0 0 2px rgba(230, 194, 0, 0.15);
+}
+
+/* Button hover glow */
+.btn-silver {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-silver:hover {
+  box-shadow: 0 0 12px rgba(230, 194, 0, 0.4);
+}
+
+/* Nav link hover */
+.nav-link:hover {
+  color: #e6c200 !important; /* gold accent */
+}
+
+/* Footer social icon hover */
+footer .text-muted:hover svg {
+  color: #e6c200 !important;
+}
